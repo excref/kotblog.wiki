@@ -3,7 +3,7 @@
 ![Domain](https://github.com/excref/kotblog/blob/master/uml/basic_domain.png?raw=true)
 
 ## man concepts 
-1.app will have 2 types of users. 
+1. app will have 2 types of users. 
 2. Admin will have permission to create blog category.
 3. Admin will have permission to create new blog-post.   
 4. User and Admin will have permission to open blog-post.
