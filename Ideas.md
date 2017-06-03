@@ -1,0 +1,1 @@
+Kotblog ideas
