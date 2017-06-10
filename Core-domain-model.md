@@ -22,4 +22,8 @@ The post domain model has
 The category domain model has
 * Name
 
+# Tag
+The tag domain model has
+* Name
+
 ![Domain](https://github.com/excref/kotblog/blob/master/uml/basic_domain.png?raw=true)
